@@ -1,0 +1,13 @@
+/* Simple styles for the ES6 Weather demo */
+:root{--accent:#4bc0c0;--bg:#f7f9fc}
+html,body{height:100%;margin:0;font-family:Segoe UI,Roboto,Arial, sans-serif;background:var(--bg);color:#111}
+.container{max-width:980px;margin:28px auto;padding:18px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(17,24,39,0.06)}
+h1{margin:0 0 16px;font-size:20px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.controls label{font-size:14px;display:flex;flex-direction:column}
+.controls input{padding:8px;border:1px solid #dfe6ef;border-radius:4px;min-width:180px}
+#fetchBtn{padding:10px 14px;border-radius:6px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+.chart-wrap{height:420px;margin-top:12px}
+#weatherChart{width:100%;height:100%}
+.info{margin-top:12px;color:#333;font-size:14px}
+@media (max-width:520px){.controls{flex-direction:column;align-items:stretch}.controls input{width:100%}}
